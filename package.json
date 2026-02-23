@@ -1,0 +1,16 @@
+{
+  "name": "sitebuild-notes-api",
+  "version": "1.0.0",
+  "description": "Structured notes API for SiteBuild Pro using Claude AI",
+  "main": "api/notes.js",
+  "type": "module",
+  "scripts": {
+    "start": "node api/notes.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
